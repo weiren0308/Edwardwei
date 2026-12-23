@@ -1,0 +1,90 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Microsoft JhengHei", "PingFang TC", sans-serif; background: #ffc83d; color: #3b1c0a; line-height: 1.7; }
+nav { display: flex; justify-content: space-between; padding: 20px 6%; font-size: 1.2rem; }
+nav a { color: inherit; margin-left: 20px; text-decoration: none; }
+header { display: flex; flex-wrap: wrap; justify-content: space-around; align-items: center; gap: 40px; min-height: 80vh; padding: 30px 6%; }
+h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.2; font-weight: 900; }
+h2 { font-size: 2rem; margin-bottom: 20px; }
+label, .btn { display: inline-block; text-decoration: none; margin: 0 6px 10px 0; font: inherit; cursor: pointer; border: 3px solid #3b1c0a; background: transparent; color: inherit; padding: 8px 22px; border-radius: 30px; transition: .2s; }
+label:hover, .btn:hover, input:checked + label { background: #3b1c0a; color: #fff; }
+.btn { margin-top: 20px; }
+
+/* 漢堡 */
+.burger { width: min(300px, 80vw); animation: float 3s ease-in-out 1.6s infinite; }
+.layer { margin-bottom: 4px; animation: drop .6s cubic-bezier(.3, 1.5, .5, 1) both; }
+.bottom { animation-delay: 0s; } .patty { animation-delay: .18s; } .cheese { animation-delay: .36s; }
+.tomato { animation-delay: .54s; } .lettuce { animation-delay: .72s; } .top { animation-delay: .9s; }
+.top { height: 100px; background: #d9822b; border-radius: 150px 150px 20px 20px; }
+.lettuce { height: 24px; background: #5da831; border-radius: 40% 60% / 80%; margin-inline: -10px; }
+.tomato { height: 26px; background: #e0392b; border-radius: 15px; }
+.cheese { height: 20px; background: #ffe566; border-radius: 4px 4px 40px 40px; }
+.patty { height: 48px; background: #6b3318; border-radius: 24px; }
+.bottom { height: 55px; background: #d9822b; border-radius: 10px 10px 45px 45px; }
+@keyframes drop { from { opacity: 0; transform: translateY(-250px); } }
+@keyframes float { 50% { transform: translateY(-14px); } }
+
+section { padding: 70px 6%; }
+#menu { background: #fff8e8; }
+input[type=radio] { position: absolute; opacity: 0; }
+input:focus-visible + label { outline: 3px solid #e0392b; }
+ul { margin-top: 15px; }
+ul { list-style: none; max-width: 700px; }
+li { display: flex; justify-content: space-between; padding: 16px 4px; border-bottom: 2px dashed #d9822b; font-size: 1.2rem; transition: transform .2s; }
+li:hover { transform: translateX(12px); }
+li { animation: slide .4s backwards; }
+#burger:checked ~ ul li:not([data-type="burger"]),
+#side:checked ~ ul li:not([data-type="side"]),
+#drink:checked ~ ul li:not([data-type="drink"]) { display: none; }
+@keyframes slide { from { opacity: 0; transform: translateX(-30px); } }
+#info { background: #3b1c0a; color: #fff8e8; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+body { animation: page .5s; }
+@keyframes page { from { opacity: 0; } }
+#menu { min-height: 100vh; }
+
+/* 食材介紹 */
+li a { color: inherit; text-decoration: none; flex: 1; }
+li small { font-size: .8rem; text-decoration: underline; }
+.pop { display: none; position: fixed; inset: 0; background: rgba(40,15,0,.75); padding: 20px; overflow: auto; z-index: 1; }
+.pop:target { display: flex; animation: page .3s; }
+.card { margin: auto; width: min(360px, 100%); background: #fff8e8; border-radius: 20px; padding: 24px; text-align: center; }
+.card div { margin-bottom: 6px; padding: 8px; border-radius: 20px; font-weight: bold; animation: drop .6s cubic-bezier(.3, 1.5, .5, 1) both; }
+.card .btn { margin: 14px 0 0; }
+
+/* 主頁特效 */
+.fx i { position: fixed; top: -60px; font-size: 2rem; font-style: normal; opacity: .6; pointer-events: none; animation: fall 9s linear infinite both; }
+@keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+h1 { animation: pop 1s cubic-bezier(.3, 1.8, .5, 1) both; }
+@keyframes pop { from { opacity: 0; transform: scale(.3) rotate(-8deg); } }
+header .btn { animation: pulse 1.5s infinite; }
+@keyframes pulse { 50% { transform: scale(1.1); box-shadow: 0 0 0 10px rgba(255,255,255,.4); } }
+header .burger:hover .layer { transform: translateX(8px) rotate(3deg); }
+.layer { transition: transform .3s; }
+.marquee { overflow: hidden; white-space: nowrap; background: #e0392b; color: #fff; padding: 12px; font-size: 1.3rem; }
+.marquee p { display: inline-block; padding-left: 100%; animation: run 15s linear infinite; }
+@keyframes run { to { transform: translateX(-100%); } }
+
+/* 購物車 */
+li { gap: 10px; flex-wrap: wrap; align-items: center; }
+.add { font-size: .9rem; padding: 4px 12px; }
+#cart { min-height: 50vh; }
+.row { display: flex; align-items: center; gap: 10px; max-width: 700px; margin-bottom: 10px; animation: slide .4s; }
+.row span { flex: 1; }
+.row button { padding: 0 12px; }
+#cart h3 { margin: 20px 0; font-size: 1.6rem; }
+#badge { position: fixed; right: 20px; bottom: 20px; background: #e0392b; color: #fff; margin: 0; }
+#badge.bump { animation: pulse .4s; }
+#pay { display: block; width: min(700px, 100%); padding: 18px; font-size: 1.6rem; font-weight: bold; background: #e0392b; border-color: #e0392b; color: #fff; }
+#badge { font-size: 2rem; padding: 16px 28px; box-shadow: 0 6px 16px rgba(0,0,0,.3); }
+#cart h2 { font-size: 2.6rem; }
+#menu li img { width: 90px; height: 80px; object-fit: cover; border-radius: 12px; transition: transform .3s; }
+#menu li:hover img { transform: scale(1.15) rotate(-5deg); }
+.tag { display: inline-block; font-style: normal; font-size: .85rem; font-weight: bold; padding: 0 10px; border-radius: 20px; color: #fff; animation: pulse 1.5s infinite; }
+.tag.hot { background: #e0392b; }
+.tag.new { background: #23752f; }
+.pop.open { display: flex; animation: page .3s; }
+/* 瓶裝飲料要完整顯示 */
+#menu li img[src$="cola.jpg"], #menu li img[src$="sprite.jpg"] { object-fit: contain; background: #fff; }

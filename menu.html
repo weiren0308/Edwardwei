@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>菜單｜堆堆漢堡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <strong><a href="index.html" style="margin:0">堆堆漢堡</a></strong>
+    <div><a href="menu.html">菜單</a><a href="index.html#info">店家資訊</a></div>
+  </nav>
+
+  <section id="menu">
+    <h2>菜單</h2>
+    <input type="radio" name="type" id="all" checked><label for="all">全部</label>
+    <input type="radio" name="type" id="burger"><label for="burger">漢堡</label>
+    <input type="radio" name="type" id="side"><label for="side">點心</label>
+    <input type="radio" name="type" id="drink"><label for="drink">飲料</label>
+    <ul>
+      <li data-type="burger"><img src="images/cheese-beef.jpg" alt=""><a href="#d0">🍔 起司牛肉漢堡　<small>看用料</small> <em class="tag hot">🔥 熱銷</em></a><b>$120</b><button class="add">加入購物車</button></li>
+      <li data-type="burger"><img src="images/pork.jpg" alt=""><a href="#d1">🥓 香煎豬肉漢堡　<small>看用料</small></a><b>$110</b><button class="add">加入購物車</button></li>
+      <li data-type="burger"><img src="images/crispy-chicken.jpg" alt=""><a href="#d2">🍗 香酥雞肉漢堡　<small>看用料</small> <em class="tag new">✨ 新品</em></a><b>$100</b><button class="add">加入購物車</button></li>
+      <li data-type="side"><img src="images/fries.jpg" alt=""><a href="#d3">🍟 現炸薯條　<small>看用料</small> <em class="tag hot">🔥 熱銷</em></a><b>$60</b><button class="add">加入購物車</button></li>
+      <li data-type="side"><img src="images/rings.jpg" alt=""><a href="#d4">🧅 洋蔥圈　<small>看用料</small></a><b>$70</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/cola.jpg" alt=""><a href="#d5">🥤 可樂　<small>看用料</small></a><b>$40</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/shake.jpg" alt=""><a href="#d6">🍓 草莓奶昔　<small>看用料</small> <em class="tag new">✨ 新品</em></a><b>$90</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/sprite.jpg" alt=""><a href="#d7">🫧 雪碧　<small>看用料</small></a><b>$40</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/blacktea.jpg" alt=""><a href="#d8">🍂 紅茶　<small>看用料</small></a><b>$35</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/greentea.jpg" alt=""><a href="#d9">🍵 綠茶　<small>看用料</small></a><b>$35</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/matcha.jpg" alt=""><a href="#d10">🌿 抹茶　<small>看用料</small></a><b>$60</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/lemontea.jpg" alt=""><a href="#d11">🍋 檸檬紅茶　<small>看用料</small></a><b>$45</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/orange.jpg" alt=""><a href="#d12">🍊 柳橙汁　<small>看用料</small></a><b>$50</b><button class="add">加入購物車</button></li>
+      <li data-type="drink"><img src="images/free.svg" alt=""><a href="#d13">♾️ 飲料無限暢飲　<small>看用料</small></a><b>$99</b><button class="add">加入購物車</button></li>
+    </ul>
+    <p>♾️ 無限暢飲每人 $99：可樂、雪碧、紅茶、綠茶、檸檬紅茶、柳橙汁喝到飽（限內用）。</p>
+  </section>
+
+  <div class="pop" id="d7">
+    <div class="card">
+      <h2>🫧 雪碧</h2>
+      <div style="background:#ffe9b0;animation-delay:0.2s">冰塊</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">雪碧</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d8">
+    <div class="card">
+      <h2>🍂 紅茶</h2>
+      <div style="background:#ffe9b0;animation-delay:0.2s">冰塊</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">紅茶</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d9">
+    <div class="card">
+      <h2>🍵 綠茶</h2>
+      <div style="background:#ffe9b0;animation-delay:0.2s">冰塊</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">綠茶</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d10">
+    <div class="card">
+      <h2>🌿 抹茶</h2>
+      <div style="background:#ffe9b0;animation-delay:0.4s">冰塊</div>
+      <div style="background:#ffe9b0;animation-delay:0.2s">鮮奶</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">抹茶粉</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d11">
+    <div class="card">
+      <h2>🍋 檸檬紅茶</h2>
+      <div style="background:#ffe9b0;animation-delay:0.6s">冰塊</div>
+      <div style="background:#ffe9b0;animation-delay:0.4s">檸檬汁</div>
+      <div style="background:#ffe9b0;animation-delay:0.2s">紅茶</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">糖</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d12">
+    <div class="card">
+      <h2>🍊 柳橙汁</h2>
+      <div style="background:#ffe9b0;animation-delay:0.2s">冰塊</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">柳橙汁</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d13">
+    <div class="card">
+      <h2>♾️ 飲料無限暢飲</h2>
+      <div style="background:#ffe9b0;animation-delay:0.4s">可樂、雪碧</div>
+      <div style="background:#ffe9b0;animation-delay:0.2s">紅茶、綠茶</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">檸檬紅茶、柳橙汁</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <section id="cart">
+    <h2>🛒 購物車</h2>
+    <div id="list"></div>
+    <h3>總金額：$<span id="total">0</span></h3>
+    <p>付款方式</p>
+    <input type="radio" name="payway" id="line" value="LINE Pay"><label for="line">LINE Pay</label>
+    <input type="radio" name="payway" id="counter" value="櫃台結帳"><label for="counter">櫃台結帳</label>
+    <input type="radio" name="payway" id="card" value="信用卡"><label for="card">信用卡</label>
+    <button id="pay">結帳</button>
+    <p id="msg" role="status"></p>
+  </section>
+  <div class="pop" id="d0">
+    <div class="card">
+      <h2>🍔 起司牛肉漢堡</h2>
+      <p>多汁牛肉搭配濃郁起司。</p>
+      <div style="background:#ffe9b0;animation-delay:1.2s">漢堡麵包</div>
+      <div style="background:#ffe9b0;animation-delay:1.0s">特製醬料</div>
+      <div style="background:#ffe9b0;animation-delay:0.8s">起司片</div>
+      <div style="background:#ffe9b0;animation-delay:0.6s">牛肉排</div>
+      <div style="background:#ffe9b0;animation-delay:0.4s">洋蔥、番茄、酸黃瓜</div>
+      <div style="background:#ffe9b0;animation-delay:0.2s">生菜</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">麵包底</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d1">
+    <div class="card">
+      <h2>🥓 香煎豬肉漢堡</h2>
+      <p>香嫩豬肉搭配新鮮生菜與特製醬料。</p>
+      <div style="background:#ffe9b0;animation-delay:1.2s">芝麻麵包</div>
+      <div style="background:#ffe9b0;animation-delay:1.0s">培根</div>
+      <div style="background:#ffe9b0;animation-delay:0.8s">特製醬料</div>
+      <div style="background:#ffe9b0;animation-delay:0.6s">豬肉排</div>
+      <div style="background:#ffe9b0;animation-delay:0.4s">番茄</div>
+      <div style="background:#ffe9b0;animation-delay:0.2s">生菜</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">麵包底</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d2">
+    <div class="card">
+      <h2>🍗 香酥雞肉漢堡</h2>
+      <p>酥脆雞肉搭配新鮮生菜。</p>
+      <div style="background:#ffe9b0;animation-delay:1.0s">漢堡麵包</div>
+      <div style="background:#ffe9b0;animation-delay:0.8s">生菜絲</div>
+      <div style="background:#ffe9b0;animation-delay:0.6s">特製醬料</div>
+      <div style="background:#ffe9b0;animation-delay:0.4s">香酥雞肉</div>
+      <div style="background:#ffe9b0;animation-delay:0.2s">酸黃瓜</div>
+      <div style="background:#ffe9b0;animation-delay:0.0s">麵包底</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d3">
+    <div class="card">
+      <h2>🍟 現炸薯條</h2>
+      <div style="background:#fff3d6;animation-delay:0.4s">海鹽</div>
+      <div style="background:#ffe566;animation-delay:0.2s">現切馬鈴薯</div>
+      <div style="background:#e8a04c;animation-delay:0.0s">植物油</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d4">
+    <div class="card">
+      <h2>🧅 洋蔥圈</h2>
+      <div style="background:#e9d5f0;animation-delay:0.4s">洋蔥圈</div>
+      <div style="background:#e8a04c;animation-delay:0.2s">麵衣（麵粉、蛋）</div>
+      <div style="background:#ffe566;animation-delay:0.0s">植物油</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d5">
+    <div class="card">
+      <h2>🥤 可樂</h2>
+      <div style="background:#d5efff;animation-delay:0.2s">冰塊</div>
+      <div style="background:#d9a07a;animation-delay:0.0s">可樂</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <div class="pop" id="d6">
+    <div class="card">
+      <h2>🍓 草莓奶昔</h2>
+      <div style="background:#fff3d6;animation-delay:0.6s">鮮奶油</div>
+      <div style="background:#ff7a6b;animation-delay:0.4s">草莓</div>
+      <div style="background:#ffe566;animation-delay:0.2s">香草冰淇淋</div>
+      <div style="background:#ffffff;animation-delay:0.0s">鮮奶</div>
+      <a class="btn" href="#menu">關閉</a>
+    </div>
+  </div>
+  <a id="badge" class="btn" href="#cart">🛒 <span id="count">0</span></a>
+  <script src="cart.js"></script>
+</body>
+</html>
